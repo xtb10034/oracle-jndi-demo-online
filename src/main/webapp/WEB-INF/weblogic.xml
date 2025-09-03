@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<weblogic-web-app
+        xmlns="http://xmlns.oracle.com/weblogic/weblogic-web-app"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://xmlns.oracle.com/weblogic/weblogic-web-app
+                        http://xmlns.oracle.com/weblogic/weblogic-web-app/1.9/weblogic-web-app.xsd">
+
+<!--        <jsp-descriptor>-->
+<!--            <keepgenerated>true</keepgenerated>-->
+<!--            <debug>true</debug>-->
+<!--        </jsp-descriptor>-->
+    <!-- 1. 可选: 描述信息 -->
+    <description>WebLogic Application Configuration</description>
+
+    <!-- 2. 容器描述符 -->
+    <container-descriptor>
+        <prefer-web-inf-classes>true</prefer-web-inf-classes>
+    </container-descriptor>
+
+    <!-- 3. 资源描述 (您的数据源配置) -->
+    <resource-description>
+        <res-ref-name>java:comp/env/DS_x</res-ref-name>
+        <jndi-name>DS_x</jndi-name>
+    </resource-description>
+
+    <!-- 4. 其他可选配置 -->
+    <context-root>/myapp</context-root>
+    <session-descriptor>
+        <timeout-secs>3600</timeout-secs>
+    </session-descriptor>
+
+</weblogic-web-app>
